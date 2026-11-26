@@ -1,0 +1,18 @@
+export type Category = 'development' | 'design' | 'writing' | 'marketing'
+export interface Job { id: string; title: string; category: Category; budget: number; duration: string; skills: string[]; description: string; client: string; posted: string }
+export interface Freelancer { id: string; name: string; role: string; category: Category; rate: number; rating: number; jobsDone: number; skills: string[]; portfolio: string[]; bio: string }
+export interface Proposal { id: string; jobId: string; jobTitle: string; price: number; cover: string; date: string }
+export const jobs: Job[] = [
+  { id: 'j1', title: 'Build a booking page for a small hotel', category: 'development', budget: 1450, duration: '3 weeks', skills: ['React', 'TypeScript', 'Tailwind'], description: 'A three page booking flow with a calendar, room selection and a confirmation screen. The design files are ready.', client: 'Cedar Stay', posted: '2026-11-24' },
+  { id: 'j2', title: 'Logo and brand kit for a coffee roaster', category: 'design', budget: 890, duration: '2 weeks', skills: ['Branding', 'Figma', 'Illustration'], description: 'Logo, colour palette, packaging labels and social templates for a new roast line.', client: 'North Roast', posted: '2026-11-23' },
+  { id: 'j3', title: 'Write 12 product guides for a kitchen store', category: 'writing', budget: 640, duration: '4 weeks', skills: ['Copywriting', 'SEO', 'Arabic'], description: 'Clear, practical guides in Arabic and English for everyday kitchen tools.', client: 'Souk Kitchen', posted: '2026-11-22' },
+  { id: 'j4', title: 'Run a two month social campaign', category: 'marketing', budget: 2100, duration: '8 weeks', skills: ['Social media', 'Ads', 'Analytics'], description: 'Plan, launch and report on a campaign for a local bookshop opening.', client: 'Paper Lane Books', posted: '2026-11-20' },
+  { id: 'j5', title: 'Redesign a checkout flow', category: 'design', budget: 1730, duration: '3 weeks', skills: ['UX', 'Figma', 'Prototyping'], description: 'Reduce drop off in a three step checkout for a fashion store.', client: 'Vela Studio', posted: '2026-11-19' },
+]
+export const freelancers: Freelancer[] = [
+  { id: 'f1', name: 'Rania Mostafa', role: 'Frontend developer', category: 'development', rate: 38, rating: 4.8, jobsDone: 47, skills: ['React', 'TypeScript', 'Tailwind'], portfolio: ['Hotel booking flow', 'Clinic dashboard', 'Storefront redesign'], bio: 'Five years building booking and storefront interfaces.' },
+  { id: 'f2', name: 'Tariq Salim', role: 'Brand designer', category: 'design', rate: 45, rating: 4.9, jobsDone: 63, skills: ['Branding', 'Figma', 'Illustration'], portfolio: ['Cedar Coffee identity', 'Bakery packaging', 'Festival poster series'], bio: 'Brand identities for food, retail and culture clients.' },
+  { id: 'f3', name: 'Huda Ayman', role: 'Content writer', category: 'writing', rate: 29, rating: 4.7, jobsDone: 38, skills: ['Copywriting', 'SEO', 'Arabic'], portfolio: ['Kitchen guides', 'Travel blog series', 'Product pages'], bio: 'Bilingual writer focused on clear, useful guides.' },
+  { id: 'f4', name: 'Omar Nabil', role: 'Performance marketer', category: 'marketing', rate: 52, rating: 4.6, jobsDone: 29, skills: ['Social media', 'Ads', 'Analytics'], portfolio: ['Bookshop launch', 'Gym membership drive', 'App install campaign'], bio: 'Small budget campaigns with weekly reporting.' },
+  { id: 'f5', name: 'Lina Haddad', role: 'Product designer', category: 'design', rate: 41, rating: 4.8, jobsDone: 52, skills: ['UX', 'Figma', 'Prototyping'], portfolio: ['Checkout redesign', 'Banking app flow', 'Onboarding screens'], bio: 'UX designer who tests with real users before shipping.' },
+]
