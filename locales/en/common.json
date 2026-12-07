@@ -1,0 +1,58 @@
+{
+  "meta": {"title": "Daywork — Hire the person, not the platform", "description": "Daywork is a freelancer marketplace for design, code and words: fixed briefs, fixed rates, and a paid trial day before anyone commits."},
+  "nav": {"product": "Talent", "features": "How it works", "how": "Rates", "pricing": "For clients", "faq": "FAQ", "cta": "Post a brief", "menu": "Menu", "close": "Close", "skip": "Skip to content", "lang": "العربية"},
+  "hero": {"eyebrow": "Freelance marketplace", "title": "Hire the person, not the résumé", "subtitle": "Post a brief with a real rate. Three freelancers answer with a plan and a fixed price. You pay for one trial day before anyone commits to a month.", "proof": "Free to post · Trial day from $180 · Escrow on every project", "trust": "4,100 freelancers and 900 studios hire here", "photoAlt": "A designer working at a laptop in a bright studio", "caption": "Hana Ito, brand designer in Osaka"},
+  "brief": {"label": "Open brief", "title": "Brand refresh for a coffee roastery", "meta": "Fixed scope · 3 weeks · Posted 2 hours ago", "budget": "$4,200", "budgetLabel": "Fixed price", "trial": "$320", "trialLabel": "Trial day", "proposals": "Proposals", "list": [
+    {"name": "Hana Ito", "role": "Brand designer · 62 jobs", "rate": "$4,200", "days": "18 days", "match": "98%"},
+    {"name": "Omar Zaki", "role": "Packaging · 41 jobs", "rate": "$3,850", "days": "21 days", "match": "94%"},
+    {"name": "Lena Frost", "role": "Type and identity · 27 jobs", "rate": "$4,600", "days": "17 days", "match": "91%"}
+  ]},
+  "strip": {"label": "Hiring this month", "names": ["Northwind Tools", "Zamil Retail", "Lumen Labs", "Crosta Bakery", "Hekayh", "Fern & Reef"]},
+  "cats": {"eyebrow": "Where people hire", "title": "Six kinds of work, one brief form", "items": [
+    {"name": "Brand and identity", "count": "612 freelancers", "from": "from $240/day", "photo": "cat-brand.jpg"},
+    {"name": "Product design", "count": "488 freelancers", "from": "from $280/day", "photo": "cat-product.jpg"},
+    {"name": "Front-end build", "count": "731 freelancers", "from": "from $300/day", "photo": "cat-code.jpg"},
+    {"name": "Copy and content", "count": "504 freelancers", "from": "from $180/day", "photo": "cat-copy.jpg"},
+    {"name": "Photo and video", "count": "349 freelancers", "from": "from $220/day", "photo": "cat-photo.jpg"},
+    {"name": "Ops and bookkeeping", "count": "276 freelancers", "from": "from $160/day", "photo": "cat-ops.jpg"}
+  ]},
+  "problem": {"eyebrow": "Why Daywork", "title": "Bidding wars waste a week", "text": "On the big platforms you post a brief and get 90 copy-pasted bids, half of them from people who did not read it. Then you negotiate, then you hope.", "items": [
+    {"title": "Three answers, not ninety", "text": "Daywork shows your brief to at most five freelancers whose last ten jobs match it. You read three plans, not a wall of greetings."},
+    {"title": "The price is the price", "text": "Freelancers quote a fixed price and a delivery date. Scope changes are logged as change orders, so nobody argues in week three."},
+    {"title": "A paid trial day first", "text": "One day, one deliverable, paid through escrow. If the fit is wrong you have lost a day, not a month."}
+  ]},
+  "features": {"eyebrow": "Built for both sides", "title": "Fair terms, in writing", "items": [
+    {"title": "Escrow on every project", "text": "The client funds the milestone before work starts. The freelancer sees the money held, not promised."},
+    {"title": "Briefs with a budget", "text": "No brief goes live without a rate range, a deadline and a named decision maker."},
+    {"title": "Portfolio, not stars", "text": "Three finished projects with the client's name, the brief and the outcome. Ratings alone tell you nothing."},
+    {"title": "Contracts in both languages", "text": "Every engagement generates a plain-language contract in English and Arabic, with the same terms."},
+    {"title": "One invoice per milestone", "text": "Automatic invoices with VAT fields, paid out on approval, and a statement the accountant accepts."},
+    {"title": "Disputes with a human", "text": "A named mediator reads the brief and the delivery, then decides within five working days."}
+  ]},
+  "steps": {"eyebrow": "How it works", "title": "Brief on Monday, trial day on Thursday", "items": [
+    {"title": "Write the brief", "text": "Scope, budget, deadline and one example of work you like. It takes eleven minutes on average."},
+    {"title": "Read three plans", "text": "Matched freelancers reply within a day with an approach, a fixed price and a start date."},
+    {"title": "Start with a trial day", "text": "Pay one day through escrow, review the deliverable, then fund the rest of the milestone or walk away."}
+  ]},
+  "social": {"eyebrow": "Both sides", "title": "What people say after the third project", "items": [
+    {"quote": "I stopped writing proposals into the void. Three briefs a month, two of them turn into work, and the rate is agreed before I open Figma.", "name": "Hana Ito", "role": "Brand designer, Osaka", "avatar": "avatar-1.jpg"},
+    {"quote": "We hired a packaging designer in four days. The trial day told us more than three interviews would have.", "name": "Youssef Amin", "role": "Founder, Crosta Bakery", "avatar": "avatar-2.jpg"},
+    {"quote": "Escrow changed how I talk to clients. I am not chasing an invoice at the end, because the money is already there.", "name": "Marta Oyelaran", "role": "Front-end developer, Lisbon", "avatar": "avatar-3.jpg"}
+  ]},
+  "pricing": {"eyebrow": "For clients", "title": "You pay when you hire", "subtitle": "Posting, matching and contracts are free. Daywork takes 6% of the project value.", "monthly": "Pay per project", "yearly": "Studio plan", "yearlyNote": "Save 2%", "note": "Freelancers keep 100% of their quoted rate. No listing fees.", "popular": "Most studios pick this", "tiers": [
+    {"name": "Post a brief", "desc": "One project at a time", "priceMonthly": "Free", "priceYearly": "Free", "period": "to post", "features": ["Three matched proposals", "Escrow payments", "Bilingual contract", "6% platform fee"], "cta": "Post a brief"},
+    {"name": "Studio", "desc": "For agencies hiring monthly", "priceMonthly": "$79", "priceYearly": "$65", "period": "per month", "features": ["Unlimited briefs", "4% platform fee", "Team seats", "Saved talent lists", "Priority matching"], "cta": "Start free month"},
+    {"name": "In-house", "desc": "For teams with a talent lead", "priceMonthly": "$240", "priceYearly": "$199", "period": "per month", "features": ["Volume rates", "Custom contract terms", "Dedicated matcher", "Invoicing on 30 days"], "cta": "Talk to us"}
+  ]},
+  "faq": {"eyebrow": "FAQ", "title": "Before you post", "items": [
+    {"q": "How are freelancers matched?", "a": "By the last ten completed projects, the tools they use, time zone overlap and availability in your dates. Your brief is never public."},
+    {"q": "What if the trial day goes badly?", "a": "You do not fund the rest of the project. The trial day is paid, the brief closes, and your next three matches are free."},
+    {"q": "Who owns the work?", "a": "You do, on final payment, with source files listed in the contract. Freelancers keep the right to show it in a portfolio unless you ask otherwise."},
+    {"q": "Can I pay in EGP?", "a": "Yes. Clients pay in USD, EUR, GBP or EGP, and freelancers withdraw in their own currency at the mid-market rate."}
+  ]},
+  "final": {"title": "Post the brief you have been rewriting", "text": "Eleven minutes now, three plans by tomorrow morning.", "cta": "Post a brief", "note": "Free to post · No listing fee · Escrow included", "photoAlt": "A freelancer reviewing a design brief on paper"},
+  "form": {"label": "Work email", "placeholder": "you@studio.com", "button": "Post a brief", "errorRequired": "Enter your work email to continue.", "errorEmail": "That address does not look right. Check it and try again.", "success": "Thanks. Your brief form is on the way.", "privacyNote": "We use your email only to set up your brief."},
+  "footer": {"tagline": "Fixed briefs, fixed rates, and a trial day before anyone commits.", "product": "Product", "company": "Company", "privacy": "Privacy policy", "terms": "Terms of service", "rights": "All rights reserved.", "privacyText": "This is a demo privacy notice. Daywork shares your brief only with matched freelancers.", "termsText": "This is a demo terms notice. The platform fee is 6% of project value unless you are on a studio plan."},
+  "cookie": {"text": "We use cookies to remember your language and keep you signed in.", "accept": "Accept", "decline": "Decline"},
+  "misc": {"demo": "Demo data", "backTop": "Back to top"}
+}
